@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  background-color: #020617; /* same navy tone for consistency */
+  color: #00ffcc;
+  font-family: 'Orbitron', sans-serif;
+}
+
+a {
+  color: #00ffcc;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #00e6b3;
+}
+
+* {
+  box-sizing: border-box;
+}
